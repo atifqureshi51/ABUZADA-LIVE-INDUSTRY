@@ -932,13 +932,13 @@ nav a:hover {
 }
 
 
-/* PETER */
+/* AZ JERRY */
 
-.team-card.peter {
+.team-card.JERRY {
   border-color: rgba(22,140,255,0.35);
 }
 
-.peter .team-symbol {
+.JERRY .team-symbol {
   color: #168cff;
 
   border: 3px solid #168cff;
